@@ -3936,6 +3936,10 @@ msgstr "Impossible de créer le bot"
 msgid "Could not create the webhook key"
 msgstr "Impossible de créer la clé de webhook"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Could not create your account"
+msgstr ""
+
 #: apps/web/src/pages/onboarding/Onboarding.tsx
 msgid "Could not create your bot"
 msgstr "Impossible de créer votre bot"
@@ -5984,6 +5988,10 @@ msgstr "Adresse e-mail"
 msgid "Email is not allowed to register"
 msgstr "Cette adresse e-mail ne peut pas s’inscrire"
 
+#: packages/i18n/src/user-error.ts
+msgid "Email is not available"
+msgstr ""
+
 #: apps/mobile/components/vault/confirm-identity.tsx
 #: apps/web/src/components/account/ConfirmIdentityDialog.tsx
 msgid "Email me a code"
@@ -6544,6 +6552,10 @@ msgstr "Obtenez un mois gratuit pour chaque ami qui commence un essai."
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Get a new code"
 msgstr "Obtenir un nouveau code"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Get a setup link"
+msgstr ""
 
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Get a sign-in code"
@@ -9229,6 +9241,10 @@ msgstr "Ouvrir Rakazo"
 msgid "Open settings"
 msgstr "Ouvrir les paramètres"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Open the setup link from your server."
+msgstr ""
+
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Open Voice"
@@ -11554,6 +11570,10 @@ msgstr "Session enregistrée"
 msgid "Set"
 msgstr "Définir"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Set up Rakazo"
+msgstr ""
+
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
 #: apps/mobile/components/inbox/inbox-footer.tsx
@@ -11605,6 +11625,10 @@ msgstr "Configuration terminée"
 #: apps/web/src/components/computers/ComputersUnavailableHint.tsx
 msgid "Setup help"
 msgstr "Aide à la configuration"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Setup is busy. Try again shortly."
+msgstr ""
 
 #: apps/mobile/components/bots/bot-look-picker.tsx
 #: apps/web/src/components/computers/ComputerProviderSettings.tsx
@@ -13033,6 +13057,10 @@ msgstr "Cette page n'est pas disponible"
 msgid "This page may not be shared with your account, or the link may be outdated. Ask the sender to check your access and the link."
 msgstr "Cette page n'est peut-être pas partagée avec votre compte, ou le lien est peut-être obsolète. Demandez à l'expéditeur de vérifier votre accès et le lien."
 
+#: packages/i18n/src/user-error.ts
+msgid "This password appeared in a data breach. Choose another."
+msgstr ""
+
 #: apps/mobile/app/routine.tsx
 #: apps/mobile/app/routines.tsx
 msgid "This permanently deletes the routine and its run history."
@@ -13106,6 +13134,10 @@ msgstr "Ce serveur nécessite un ID client OAuth. Ajoutez-en un dans Gérer les 
 #: packages/i18n/src/run-error.ts
 msgid "This server's tool result does not fit the model. Turn off Keep tool results whole for that server, or choose another model."
 msgstr "Le résultat d'outil de ce serveur ne tient pas dans le modèle. Désactivez Conserver les résultats d'outils en entier pour ce serveur, ou choisissez un autre modèle."
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "This setup link is invalid or expired."
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
@@ -14350,6 +14382,10 @@ msgstr "Tout est prêt"
 #: apps/mobile/app/(settings)/profile.tsx
 msgid "Your account"
 msgstr "Votre compte"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Your account was created."
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/run-error.ts

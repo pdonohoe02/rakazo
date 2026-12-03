@@ -3937,6 +3937,10 @@ msgstr "無法建立機器人"
 msgid "Could not create the webhook key"
 msgstr "無法建立 Webhook 金鑰"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Could not create your account"
+msgstr ""
+
 #: apps/web/src/pages/onboarding/Onboarding.tsx
 msgid "Could not create your bot"
 msgstr "無法建立你的機器人"
@@ -5985,6 +5989,10 @@ msgstr "電子郵件地址"
 msgid "Email is not allowed to register"
 msgstr "該電子信箱不允許註冊"
 
+#: packages/i18n/src/user-error.ts
+msgid "Email is not available"
+msgstr ""
+
 #: apps/mobile/components/vault/confirm-identity.tsx
 #: apps/web/src/components/account/ConfirmIdentityDialog.tsx
 msgid "Email me a code"
@@ -6545,6 +6553,10 @@ msgstr "每有一位朋友開始試用，你就能獲得一個月免費。"
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Get a new code"
 msgstr "取得新驗證碼"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Get a setup link"
+msgstr ""
 
 #: apps/web/src/components/models/SubscriptionSignInSteps.tsx
 msgid "Get a sign-in code"
@@ -9230,6 +9242,10 @@ msgstr "開啟 Rakazo"
 msgid "Open settings"
 msgstr "開啟設定"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Open the setup link from your server."
+msgstr ""
+
 #: apps/mobile/lib/composer/composer-dictation.ts
 #: apps/mobile/lib/thread/thread-voice.ts
 msgid "Open Voice"
@@ -11555,6 +11571,10 @@ msgstr "工作階段已儲存"
 msgid "Set"
 msgstr "設定"
 
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Set up Rakazo"
+msgstr ""
+
 #: apps/mobile/app/(settings)/_layout.tsx
 #: apps/mobile/components/calls/CallCard.tsx
 #: apps/mobile/components/inbox/inbox-footer.tsx
@@ -11606,6 +11626,10 @@ msgstr "設定完成"
 #: apps/web/src/components/computers/ComputersUnavailableHint.tsx
 msgid "Setup help"
 msgstr "設定說明"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Setup is busy. Try again shortly."
+msgstr ""
 
 #: apps/mobile/components/bots/bot-look-picker.tsx
 #: apps/web/src/components/computers/ComputerProviderSettings.tsx
@@ -13034,6 +13058,10 @@ msgstr "此頁面無法使用"
 msgid "This page may not be shared with your account, or the link may be outdated. Ask the sender to check your access and the link."
 msgstr "此頁面可能未與你的帳號分享，或連結可能已過期。請傳送者檢查你的存取權限和連結。"
 
+#: packages/i18n/src/user-error.ts
+msgid "This password appeared in a data breach. Choose another."
+msgstr ""
+
 #: apps/mobile/app/routine.tsx
 #: apps/mobile/app/routines.tsx
 msgid "This permanently deletes the routine and its run history."
@@ -13107,6 +13135,10 @@ msgstr "此伺服器需要 OAuth 用戶端 ID。請在「管理 MCP 伺服器」
 #: packages/i18n/src/run-error.ts
 msgid "This server's tool result does not fit the model. Turn off Keep tool results whole for that server, or choose another model."
 msgstr "此伺服器的工具結果超出模型容量。請關閉該伺服器的「保留完整工具結果」，或選擇其他模型。"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "This setup link is invalid or expired."
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/vault.ts
@@ -14351,6 +14383,10 @@ msgstr "一切就緒"
 #: apps/mobile/app/(settings)/profile.tsx
 msgid "Your account"
 msgstr "你的帳號"
+
+#: apps/web/src/pages/auth/Auth.tsx
+msgid "Your account was created."
+msgstr ""
 
 #. js-lingui-explicit-id
 #: packages/i18n/src/run-error.ts
